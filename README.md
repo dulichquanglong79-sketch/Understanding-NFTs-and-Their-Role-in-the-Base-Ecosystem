@@ -37,7 +37,7 @@ Easy integration with decentralized applications.
 
 Opportunities for digital creators and communities.
 
-6. My Learning Activities
+**6. My Learning Activities**
 
 Explored the concept of non-fungible tokens.
 
