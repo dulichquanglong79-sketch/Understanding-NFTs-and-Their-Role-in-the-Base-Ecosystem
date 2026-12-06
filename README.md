@@ -25,5 +25,17 @@ Base is an Ethereum Layer 2 network that supports smart contracts and NFT develo
 
 Developers can create and deploy NFT collections on Base using compatible smart contract standards such as ERC-721 and ERC-1155.
 
+**5. Benefits of NFTs**
+
+Verifiable digital ownership.
+
+Transparent transaction history.
+
+Programmable asset functionality.
+
+Easy integration with decentralized applications.
+
+Opportunities for digital creators and communities.
+
 
 
