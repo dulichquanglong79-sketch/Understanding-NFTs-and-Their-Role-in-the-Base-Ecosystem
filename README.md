@@ -37,5 +37,17 @@ Easy integration with decentralized applications.
 
 Opportunities for digital creators and communities.
 
+6. My Learning Activities
+
+Explored the concept of non-fungible tokens.
+
+Studied ERC-721 and ERC-1155 standards.
+
+Learned how NFT smart contracts work.
+
+Explored NFT projects within the Base ecosystem.
+
+Studied how blockchain verifies digital ownership.
+
 
 
