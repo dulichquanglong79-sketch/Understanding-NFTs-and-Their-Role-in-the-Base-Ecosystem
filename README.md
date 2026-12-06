@@ -7,7 +7,7 @@ A Non-Fungible Token (NFT) is a unique digital asset recorded on a blockchain. U
 ### 2. How Do NFTs Work?
 NFTs use smart contracts to manage ownership and transfers of digital assets. Blockchain technology allows anyone to verify transaction history and token ownership.
 
-3. Common NFT Use Cases
+**3. Common NFT Use Cases**
 
 Digital art and collectibles.
 
