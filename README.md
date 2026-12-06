@@ -45,6 +45,11 @@ Studied ERC-721 and ERC-1155 standards.
 
 Learned how NFT smart contracts work.
 
+****7. Future Learning Goals**
+My next goal is to create a simple NFT smart contract, understand the minting process, and explore more NFT applications on Base.
+
+Learning, Exploring, and Building in the Web3 Ecosystem!
+
 Explored NFT projects within the Base ecosystem.
 
 Studied how blockchain verifies digital ownership.
