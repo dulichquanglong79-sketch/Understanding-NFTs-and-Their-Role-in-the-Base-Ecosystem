@@ -19,5 +19,11 @@ Event tickets and certificates.
 
 Digital identity and proof of ownership.
 
+**4. NFTs on the Base Network**
+
+Base is an Ethereum Layer 2 network that supports smart contracts and NFT development.
+
+Developers can create and deploy NFT collections on Base using compatible smart contract standards such as ERC-721 and ERC-1155.
+
 
 
